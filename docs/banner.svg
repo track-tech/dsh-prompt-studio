@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-label="Prompt Studio — editable system prompt mode for DeepSeek Harness">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D18"/>
+      <stop offset="0.55" stop-color="#0C1526"/>
+      <stop offset="1" stop-color="#101E36"/>
+    </linearGradient>
+    <linearGradient id="title" x1="80" y1="96" x2="560" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#BFD3FF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="266" x2="520" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B8CFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1130 20) rotate(130) scale(520 520)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E6BFF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#2E6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#8FB4FF" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+  <rect width="1280" height="360" fill="url(#glow)"/>
+
+  <text x="80" y="84" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" letter-spacing="4" fill="#7C93C8">DEEPSEEK HARNESS · AGENT PRESET</text>
+
+  <text x="80" y="160" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="66" font-weight="700" fill="url(#title)">Prompt Studio</text>
+
+  <text x="82" y="205" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="27" fill="#CBD5E1">可编辑系统提示词模式</text>
+  <text x="82" y="239" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#8FA3C4">标准模式工具面 · 每次请求实时读取 · 改完下一轮生效</text>
+
+  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="13">
+    <rect x="80" y="270" width="196" height="34" rx="17" fill="#12203A" stroke="#27436F"/>
+    <text x="178" y="292" text-anchor="middle" fill="#A9C2F5">SYSTEM_PROMPT.md</text>
+
+    <rect x="288" y="270" width="146" height="34" rx="17" fill="#12203A" stroke="#27436F"/>
+    <text x="361" y="292" text-anchor="middle" fill="#A9C2F5">live re-read</text>
+
+    <rect x="446" y="270" width="148" height="34" rx="17" fill="#12203A" stroke="#27436F"/>
+    <text x="520" y="292" text-anchor="middle" fill="#A9C2F5">prompt_file</text>
+  </g>
+
+  <g>
+    <rect x="744" y="58" width="456" height="244" rx="16" fill="#0A1322" stroke="#243A60"/>
+    <rect x="744" y="58" width="456" height="44" rx="16" fill="#0F1B30"/>
+    <rect x="744" y="86" width="456" height="16" fill="#0F1B30"/>
+    <circle cx="772" cy="80" r="4.5" fill="#3A4E70"/>
+    <circle cx="788" cy="80" r="4.5" fill="#3A4E70"/>
+    <circle cx="804" cy="80" r="4.5" fill="#3A4E70"/>
+    <text x="1176" y="85" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="12" fill="#6E86AA">SYSTEM_PROMPT.md</text>
+
+    <g font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="13.5">
+      <text x="770" y="128" fill="#6E86AA"># 角色</text>
+      <text x="770" y="150" fill="#C9D6EA">你是这个项目的编码代理。</text>
+      <text x="770" y="172" fill="#C9D6EA">目标是把事做完、做对。</text>
+
+      <rect x="762" y="184" width="404" height="26" rx="6" fill="#12233F"/>
+      <rect x="762" y="184" width="3" height="26" rx="1.5" fill="#5B8CFF"/>
+      <text x="774" y="202" fill="#DCE7F8"># 工作方式</text>
+
+      <text x="770" y="228" fill="#C9D6EA">1. 先读后写，查得到的事实自己查</text>
+      <text x="770" y="250" fill="#C9D6EA">2. 能跑测试就跑，不能验证就说明</text>
+      <text x="770" y="272" fill="#8FA3C4">3. 结论先行：结果 / 证据 / 下一步</text>
+    </g>
+
+    <circle cx="772" cy="292" r="4" fill="#34D399"/>
+    <text x="786" y="296" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#7FDBB6">saved · applies on next request</text>
+  </g>
+
+  <rect x="0" y="356" width="1280" height="4" fill="url(#accent)" opacity="0.9"/>
+</svg>

@@ -1,0 +1,44 @@
+{
+  "name": "dsh-prompt-studio",
+  "version": "1.0.0",
+  "description": "Prompt Studio mode for DeepSeek Harness: a system prompt read live from a user-editable file.",
+  "type": "module",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "agent-preset",
+    "system-prompt",
+    "prompt-engineering"
+  ],
+  "homepage": "https://github.com/track-tech/dsh-prompt-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/track-tech/dsh-prompt-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/track-tech/dsh-prompt-studio/issues"
+  },
+  "license": "MIT",
+  "author": "track-tech",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg",
+    "templates",
+    "docs",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

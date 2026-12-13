@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="Prompt Studio">
+  <defs>
+    <linearGradient id="ps-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E6BFF"/>
+      <stop offset="1" stop-color="#0FB5C9"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#ps-bg)"/>
+  <rect x="14" y="12" width="36" height="40" rx="7" fill="#FFFFFF" fill-opacity="0.96"/>
+  <rect x="21" y="21" width="18" height="3.2" rx="1.6" fill="#2E6BFF"/>
+  <rect x="21" y="29" width="22" height="3.2" rx="1.6" fill="#9DB7FF"/>
+  <rect x="21" y="37" width="13" height="3.2" rx="1.6" fill="#9DB7FF"/>
+  <path d="M38.5 33.5l8.2 8.2-2.6 1-1 2.6-8.2-8.2 3.6-3.6z" fill="#0E1C3D"/>
+  <path d="M38.5 33.5l2.4 2.4-3.6 3.6-2.4-2.4 3.6-3.6z" fill="#7C93C8"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Prompt Studio",
+    "description": "Standard mode with a live-editable system prompt file: save the file, and the next request follows the new prompt.",
+    "detail": "docs/DETAIL.md"
+  }
+}

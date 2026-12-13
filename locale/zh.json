@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Prompt Studio · 提示词工坊",
+    "description": "在标准模式上加一份可实时编辑的系统提示词文件：改完文件，下一轮请求就按新提示词执行。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
