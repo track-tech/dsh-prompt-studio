@@ -8,7 +8,7 @@
 
 标准模式的全部工具 · 每次请求实时读取 · 改完下一轮生效 · Agent 也能自己改
 
-[![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-0.3.0--rc.1-4B6BFB?style=flat-square)](#兼容性)
+[![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-0.3.0--rc.2-4B6BFB?style=flat-square)](#兼容性)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-2EA043?style=flat-square)](#兼容性)
 [![License](https://img.shields.io/badge/license-MIT-3DA639?style=flat-square)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/track-tech/dsh-prompt-studio?style=flat-square)](https://github.com/track-tech/dsh-prompt-studio/stargazers)
@@ -217,7 +217,7 @@ plugin_manager → install_bundle → <本目录>
 
 ## 兼容性
 
-- 在 **DSH 0.3.0-rc.1**（Desktop）上验证；未声明 `engines.dsh`，跨大版本升级后建议先在一台机器试装。
+- 在 **DSH 0.3.0-rc.2**（Desktop）上验证；`engines.dsh` 声明为 `^0.3.0-rc.2`，更早的版本或新的大版本会被 DSH 的兼容性检查拒绝。
 - **Windows / macOS / Linux**：组合里的 shell 行用 `!!js process.platform` 自动切换（Windows 用 pwsh，其余用 bash）；插件只依赖 Node 内置模块。
 - **按 profile 生效**：Desktop profile 装一次，该 profile 下的会话都能选；换 profile 要重装。
 - 目标机需要 Full access 或审批才能安装 bundle。

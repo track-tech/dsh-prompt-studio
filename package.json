@@ -1,6 +1,6 @@
 {
   "name": "dsh-prompt-studio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prompt Studio mode for DeepSeek Harness: a system prompt read live from a user-editable file.",
   "type": "module",
   "keywords": [
@@ -21,6 +21,9 @@
   },
   "license": "MIT",
   "author": "track-tech",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
   "exports": {
     ".": "./index.js",
     "./locale/*.json": "./locale/*.json",
